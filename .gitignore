@@ -1,0 +1,25 @@
+# Окружение и секреты
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Локальные данные, кэш и оффлайн-очередь
+data/
+reports/
+test_frames/
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.csv
+
+# Скачанные ONNX-модели (можно восстановить автоматически)
+models/*.onnx
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
