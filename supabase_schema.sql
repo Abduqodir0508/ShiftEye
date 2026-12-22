@@ -136,6 +136,11 @@ alter table public.employees enable row level security;
 alter table public.face_embeddings enable row level security;
 alter table public.attendance_logs enable row level security;
 
+-- Явные права для роли service_role (нужно в новых проектах Supabase)
+grant usage on schema public to service_role;
+grant select, insert, update, delete on all tables in schema public to service_role;
+grant usage, select on all sequences in schema public to service_role;
+
 -- -----------------------------------------------------------------------------
 -- Пример стартовой записи (одна тестовая аптека)
 -- Скопируйте tenant_id в ваш файл .env
